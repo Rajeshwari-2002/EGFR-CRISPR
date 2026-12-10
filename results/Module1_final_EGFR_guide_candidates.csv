@@ -1,0 +1,3 @@
+guide_id,guide_sequence,pam,pam_strand,spacer_start,spacer_end,GC_percent,transcript_coverage_percent,exact_matches,one_mismatch,two_mismatches,three_mismatches,homopolymer_warning,polyT_warning,predicted_cut_genomic,predicted_cut_CDS,approx_protein_position
+EGFR_gRNA_0153,TCCTGCCGCGTATGATTTCT,AGG,-,55157724,55157743,50.0,81.82,1,0,0,0,False,False,55157726,1271,424
+EGFR_gRNA_0155,ACCTAGAAATCATACGCGGC,AGG,+,55157720,55157739,50.0,81.82,1,0,0,0,False,False,55157736,1281,427

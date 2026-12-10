@@ -1,0 +1,36 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Sensitive configuration
+.env
+*.secret
+
+# Large reference genome files
+*.fa
+*.fasta
+*.fai
+*.gtf
+*.gtf.gz
+
+# Temporary files
+*.tmp
+*.bak

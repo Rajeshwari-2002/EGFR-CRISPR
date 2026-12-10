@@ -1,0 +1,2 @@
+gene,gene_id,canonical_transcript,genome_build,annotation_release,gtf_cds_length,stop_codon,ensembl_cds_fasta_length,sequence_match_excluding_stop_codon,validation_status
+EGFR,ENSG00000146648,ENST00000275493,GRCh38,115,3630,TGA,3633,True,PASS
