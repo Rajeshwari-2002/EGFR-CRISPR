@@ -1,0 +1,4 @@
+# Normalise line endings so edits on Windows do not show up as whole-file changes
+* text=auto
+*.png binary
+*.gz binary

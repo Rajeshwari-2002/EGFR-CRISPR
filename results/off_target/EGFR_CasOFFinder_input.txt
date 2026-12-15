@@ -1,4 +1,4 @@
-/home/sbst/Documents/c/EGFR-CRISPR/data/reference/data/reference/cas_offinder_GRCh38
+data/reference/cas_offinder_GRCh38
 NNNNNNNNNNNNNNNNNNNNNGG
 GCTGCCCCGGCCGTCCCGGANNN 3
 CGCTGCCCCGGCCGTCCCGGNNN 3

@@ -1,0 +1,11 @@
+# Python dependencies for the notebook and scripts.
+# Cas-OFFinder is a separate command-line tool: install it with conda (see environment.yml)
+# or follow https://github.com/snugel/cas-offinder
+biopython
+pandas
+numpy
+matplotlib
+requests
+pyfaidx
+jupyterlab
+ipykernel

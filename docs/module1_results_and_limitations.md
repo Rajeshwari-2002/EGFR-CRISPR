@@ -4,7 +4,7 @@
 
 This project presents a computational workflow for designing and prioritising CRISPR-Cas9 guide RNAs targeting the human **Epidermal Growth Factor Receptor (EGFR)** gene.
 
-The study combines reference-genome-based guide design, sequence validation, transcript conservation analysis, genome-wide off-target screening and hypothetical editing outcome simulation to identify candidate guides for further investigation of EGFR disruption.
+This study combines reference-genome-based guide design, sequence validation, transcript conservation analysis, genome-wide off-target screening and hypothetical editing outcome simulation to identify candidate guides for further investigation of EGFR disruption.
 
 **Project type:** Computational Bioinformatics  
 **Genome assembly:** GRCh38  
@@ -58,21 +58,23 @@ These results illustrate possible consequences of different editing outcomes; th
 
 ## Repository structure
 
-- `notebooks/` – Main computational analysis.
-- `data/reference/` – Reference-data documentation.
-- `data/processed/` – Intermediate analysis files.
-- `results/tables/` – Final candidate and analysis tables.
+- `notebooks/` – Main computational analysis (`01_EGFR_CRISPR_Guide_Design.ipynb`).
+- `scripts/` – `verify_results.py` (re-derives the headline numbers from the saved results) and `make_figure.py`.
+- `results/tables/` – Candidate, quality-control, transcript-coverage, off-target-annotation and final shortlist tables.
+- `results/off_target/` – Cas-OFFinder input and raw output.
 - `results/figures/` – Visualisations.
-- `results/off_target/` – Off-target screening output.
-- `docs/` – Results, interpretation and limitations.
+- `data/reference/` – Reference-data documentation; the downloaded files themselves are git-ignored.
+- `docs/` – Results, interpretation, limitations and methodology notes.
 
 ## Software and reproducibility
 
 The analysis was performed using Python and command-line bioinformatics tools.
 
-See `environment.yml` and `requirements.txt` for the Python dependencies. Cas-OFFinder is an additional command-line dependency.
+See `environment.yml` (conda) or `requirements.txt` (pip) for the Python dependencies. Cas-OFFinder is an additional command-line dependency; its version is printed at the end of the notebook and should be recorded with any reported results.
 
-The reference genome and Ensembl annotation files are not included because of their size. Their sources, versions and expected filenames are documented in `data/reference/README.md`.
+The reference genome and Ensembl annotation files are not included because of their size. Their sources, versions and expected filenames are documented in `data/reference/README.md`. The notebook downloads them automatically.
+
+`python scripts/verify_results.py` re-derives the 478 → 373 → 2 shortlist from the committed result files without any reference data.
 
 ## Scientific interpretation and limitations
 

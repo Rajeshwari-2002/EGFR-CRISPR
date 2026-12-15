@@ -1,14 +1,17 @@
 name: egfr_crispr
 channels:
   - conda-forge
+  - bioconda
 dependencies:
   - python=3.11
   - biopython
   - pandas
   - numpy
   - matplotlib
-  - seaborn
   - requests
   - jupyterlab
   - ipykernel
-  - tqdm
+  - cas-offinder      # genome-wide off-target search (bioconda; Linux / macOS)
+  - pip
+  - pip:
+      - pyfaidx

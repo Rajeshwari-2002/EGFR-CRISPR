@@ -1,10 +1,20 @@
+# Reference genome / annotation (large; downloaded by the notebook, see data/reference/README.md)
+data/reference/*
+!data/reference/README.md
+*.fa
+*.fasta
+*.fai
+*.fa.gz
+*.fasta.gz
+*.gtf
+*.gtf.gz
+*.part
 
-# Python cache files
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
-# Jupyter temporary files
+# Jupyter
 .ipynb_checkpoints/
 
 # Virtual environments
@@ -12,25 +22,14 @@ __pycache__/
 venv/
 env/
 
-# System files
+# Editor / OS files
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
 
-# IDE settings
-.vscode/
-.idea/
-
-# Sensitive configuration
+# Secrets and scratch
 .env
 *.secret
-
-# Large reference genome files
-*.fa
-*.fasta
-*.fai
-*.gtf
-*.gtf.gz
-
-# Temporary files
 *.tmp
 *.bak
